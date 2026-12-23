@@ -1,0 +1,132 @@
+--- a/index.html
++++ b/index.html
+@@ -31,7 +31,7 @@
+         <p class="eyebrow"><span></span> THE HAGERTY STANDARD</p>
+         <h1>BUILT TO BE<br><em>YOURS.</em></h1>
+         <p class="hero-lede">Thoughtful refinishing. Personal detail. Timeless craftsmanship.</p>
+-        <p class="hero-sub">Specialty customization and restoration services for privately owned firearms.</p>
++        <p class="hero-sub">Specialty customization, gunsmithing, and restoration for privately owned firearms.</p>
+         <div class="hero-actions"><a class="button button-gold" href="#services">Explore Services <b>→</b></a><a class="text-link" href="#contact">Start a project <span>↗</span></a></div>
+       </div>
+       <div class="hero-stamp"><strong>HA</strong><span>CRAFTED WITH<br>INTENTION</span></div>
+@@ -40,7 +40,7 @@
+ 
+     <section class="intro section-wrap">
+       <div class="section-kicker">01 — THE WORKSHOP</div>
+-      <div class="intro-copy"><h2>Respect the original.<br><em>Make it personal.</em></h2><p>At Hagerty Armory, we believe a well-cared-for firearm deserves careful attention. From traditional metal finishes to custom engraving, our work is centered on quality, clear communication, and respect for the piece entrusted to us.</p><a class="under-link" href="#craft">Discover our approach <span>↗</span></a></div>
++      <div class="intro-copy"><h2>Respect the original.<br><em>Make it personal.</em></h2><p>At Hagerty Armory, we believe a well-cared-for firearm deserves careful attention. From Cerakote and traditional bluing to custom laser engraving and general gunsmithing, our work is centered on quality, clear communication, and respect for the piece entrusted to us.</p><a class="under-link" href="#craft">Discover our approach <span>↗</span></a></div>
+       <div class="intro-note"><span class="quote-mark">“</span><p>Good work is never just about the finish. It’s about the care behind it.</p><small>THE HAGERTY APPROACH</small></div>
+     </section>
+ 
+@@ -49,16 +49,16 @@
+         <div class="section-heading"><div><div class="section-kicker">02 — WHAT WE DO</div><h2>THE SERVICES</h2></div><p>Specialty care for the details that matter.<br>Every project begins with a conversation.</p></div>
+         <div class="service-grid">
+           <article class="service-card service-wide">
+-            <div class="service-image image-blue"></div><div class="service-info"><span>01 / METAL FINISHING</span><h3>Traditional Bluing</h3><p>Classic blue-black finishes and careful metal preparation to refresh the look of eligible components.</p><a href="#contact">Discuss bluing <b>↗</b></a></div>
++            <div class="service-image image-blue"></div><div class="service-info"><span>01 / METAL FINISHING</span><h3>Traditional Bluing</h3><p>Traditional hot and cold bluing, Cerakote finishes, and careful sandblasting and surface preparation.</p><a href="#contact">Discuss bluing <b>↗</b></a></div>
+           </article>
+           <article class="service-card">
+-            <div class="service-image image-laser"></div><div class="service-info"><span>02 / PERSONAL DETAIL</span><h3>Laser Engraving</h3><p>Personalized decorative engraving, monograms, and approved custom artwork.</p><a href="#contact">Discuss engraving <b>↗</b></a></div>
++            <div class="service-image image-laser"></div><div class="service-info"><span>02 / PERSONAL DETAIL</span><h3>Laser Engraving</h3><p>Personalized laser engraving, monograms, and custom decorative artwork.</p><a href="#contact">Discuss engraving <b>↗</b></a></div>
+           </article>
+           <article class="service-card">
+-            <div class="service-image image-refinish"></div><div class="service-info"><span>03 / MODERN FINISHES</span><h3>Custom Refinishing</h3><p>Explore suitable refinishing options and color choices for a clean, cohesive appearance.</p><a href="#contact">Explore finishes <b>↗</b></a></div>
++            <div class="service-image image-refinish"></div><div class="service-info"><span>03 / MODERN FINISHES</span><h3>Cerakote & Sandblasting</h3><p>Custom Cerakote finishes, surface preparation, and sandblasting for eligible components.</p><a href="#contact">Explore finishes <b>↗</b></a></div>
+           </article>
+           <article class="service-card">
+-            <div class="service-image image-restoration"></div><div class="service-info"><span>04 / PRESERVATION</span><h3>Restoration & Care</h3><p>Cosmetic restoration, preservation-minded care, and evaluation of finish condition.</p><a href="#contact">Ask about restoration <b>↗</b></a></div>
++            <div class="service-image image-restoration"></div><div class="service-info"><span>04 / PRESERVATION</span><h3>Gunsmithing & Restoration</h3><p>General gunsmithing, restoration, barrel threading, and sight rail installation.</p><a href="#contact">Ask about restoration <b>↗</b></a></div>
+           </article>
+         </div>
+         <p class="service-footnote">Service availability depends on the item, its condition, applicable law, and an in-person assessment.</p>
+@@ -66,7 +66,7 @@
+     </section>
+ 
+     <section class="craft-section" id="craft">
+-      <div class="craft-photo"></div><div class="craft-content"><div class="section-kicker">03 — THE HAGERTY DIFFERENCE</div><h2>DETAIL IS<br><em>THE WHOLE POINT.</em></h2><p>We take a measured approach to every project: understand what you want, assess what’s appropriate, and agree on the work before anything begins.</p><div class="craft-points"><div><b>01</b><span><strong>Personal consultation</strong><small>Your goals guide the conversation.</small></span></div><div><b>02</b><span><strong>Clear expectations</strong><small>Scope, timing, and estimate discussed up front.</small></span></div><div><b>03</b><span><strong>Careful workmanship</strong><small>Respect for your property at every step.</small></span></div></div><a class="button button-outline" href="#contact">Talk with the shop <b>→</b></a></div>
++      <div class="craft-photo"></div><div class="craft-content"><div class="section-kicker">03 — THE HAGERTY DIFFERENCE</div><h2>DETAIL IS<br><em>THE WHOLE POINT.</em></h2><p>We take a measured approach to every project: understand what you want, assess what’s appropriate, and agree on the work before anything begins. Hagerty Armory also offers FFL transfer services as a licensed Type 07 firearms dealer and manufacturer.</p><div class="craft-points"><div><b>01</b><span><strong>Personal consultation</strong><small>Your goals guide the conversation.</small></span></div><div><b>02</b><span><strong>Clear expectations</strong><small>Scope, timing, and estimate discussed up front.</small></span></div><div><b>03</b><span><strong>Careful workmanship</strong><small>Respect for your property at every step.</small></span></div></div><a class="button button-outline" href="#contact">Talk with the shop <b>→</b></a></div>
+     </section>
+ 
+     <section class="process-section section-wrap" id="process">
+@@ -77,11 +77,13 @@
+     <section class="quote-band"><div class="quote-inner"><span>HAGERTY ARMORY</span><h2>MAKE IT MEAN SOMETHING.</h2><a class="button button-gold" href="#contact">Start a conversation <b>→</b></a></div></section>
+ 
+     <section class="contact-section section-wrap" id="contact">
+-      <div class="contact-copy"><div class="section-kicker">05 — GET IN TOUCH</div><h2>LET’S TALK<br><em>ABOUT YOUR PROJECT.</em></h2><p>Tell us what you have in mind. We’ll follow up to discuss the details and next steps.</p><div class="contact-detail"><span>SHOP INQUIRIES</span><strong>By appointment</strong><small>Serving Ohio · Contact us for current shop details</small></div></div>
++      <div class="contact-copy"><div class="section-kicker">05 — GET IN TOUCH</div><h2>LET’S TALK<br><em>ABOUT YOUR PROJECT.</em></h2><p>Tell us what you have in mind. We’ll follow up to discuss the details and next steps.</p><div class="contact-detail"><span>VISIT BY APPOINTMENT</span><strong>201 W North St</strong><small>McArthur, OH 45651 · Home-based FFL dealer; local pickup by appointment.</small></div>
++      <div class="contact-detail contact-lines"><span>CALL OR EMAIL</span><a href="tel:+17402534174">(740) 253-4174</a><a href="mailto:hagertyarmory@gmail.com">hagertyarmory@gmail.com</a></div>
++      <div class="contact-detail"><span>FFL SERVICES</span><strong>Type 07 FFL</strong><small>Licensed firearms dealer and manufacturer. Contact the shop in advance for transfer instructions.</small></div></div>
+       <form class="contact-form" id="quote-form">
+         <div class="form-row"><label>Your name<input name="name" autocomplete="name" required placeholder="Name"></label><label>Email address<input name="email" type="email" autocomplete="email" required placeholder="you@example.com"></label></div>
+         <label>What service are you interested in?
+-          <select name="service" required><option value="">Select a service</option><option>Traditional bluing</option><option>Laser engraving</option><option>Custom refinishing</option><option>Restoration & care</option><option>Not sure yet</option></select>
++          <select name="service" required><option value="">Select a service</option><option>Traditional bluing</option><option>Laser engraving</option><option>Cerakote / sandblasting</option><option>Gunsmithing / restoration</option><option>Barrel threading / sight rail installation</option><option>FFL transfer inquiry</option><option>Not sure yet</option></select>
+         </label>
+         <label>Tell us a little about your project<textarea name="message" rows="5" required placeholder="Share your goals, preferred timing, and any questions. Please do not include serial numbers or other sensitive identifying details."></textarea></label>
+         <button class="button button-gold submit-button" type="submit">Prepare inquiry <b>→</b></button>
+@@ -91,14 +93,14 @@
+     </section>
+ 
+     <section class="faq-section" id="faq"><div class="section-wrap"><div class="section-kicker">06 — GOOD TO KNOW</div><h2>FREQUENT QUESTIONS</h2><div class="faq-list">
+-      <details><summary>Do you work on customer-owned firearms?</summary><p>Hagerty Armory is presented as a customization and refinishing service for privately owned firearms. Any work is subject to verification of eligibility, applicable law, and shop acceptance.</p></details>
++      <details><summary>Do you work on customer-owned firearms?</summary><p>Hagerty Armory offers customization and gunsmithing for privately owned firearms, along with FFL transfer services. All services and transfers are subject to verification, shop acceptance, and applicable federal, state, and local law. Contact the shop before arranging delivery or pickup.</p></details>
+       <details><summary>Can I get a price before bringing something in?</summary><p>We can discuss a preliminary estimate after learning about the requested service. Final scope and pricing may depend on an in-person assessment.</p></details>
+-      <details><summary>Do you accept walk-ins or shipped items?</summary><p>Contact the shop before visiting or arranging delivery. Do not mail or bring any item without receiving explicit instructions and confirmation first.</p></details>
++      <details><summary>Do you accept walk-ins or shipped items?</summary><p>The shop operates by appointment from 201 W North St, McArthur, OH 45651. Contact (740) 253-4174 or hagertyarmory@gmail.com before visiting or arranging delivery. Do not mail or bring any item without receiving explicit instructions and confirmation first.</p></details>
+       <details><summary>How long does a project take?</summary><p>Timing varies by service, condition, and current workload. We’ll discuss an estimated timeline during the consultation.</p></details>
+     </div></div></section>
+   </main>
+ 
+-  <footer class="site-footer"><div class="footer-main"><a class="brand footer-brand" href="#home"><span class="brand-mark">HA</span><span class="brand-copy"><strong>HAGERTY <i>ARMORY</i></strong><small>FIREARM CUSTOMIZATION</small></span></a><p>Thoughtful refinishing.<br>Personal detail. Timeless craftsmanship.</p><a class="footer-top" href="#home">BACK TO TOP ↑</a></div><div class="footer-bottom"><span>© <span id="year"></span> HAGERTY ARMORY. ALL RIGHTS RESERVED.</span><span>ALL SERVICES SUBJECT TO APPLICABLE FEDERAL, STATE & LOCAL LAW.</span></div></footer>
++  <footer class="site-footer"><div class="footer-main"><a class="brand footer-brand" href="#home"><span class="brand-mark">HA</span><span class="brand-copy"><strong>HAGERTY <i>ARMORY</i></strong><small>FIREARM CUSTOMIZATION & FFL SERVICES</small></span></a><p>201 W North St, McArthur, OH 45651<br><a href="tel:+17402534174">(740) 253-4174</a> · <a href="mailto:hagertyarmory@gmail.com">hagertyarmory@gmail.com</a><br>Local pickup by appointment.</p><a class="footer-top" href="#home">BACK TO TOP ↑</a></div><div class="footer-bottom"><span>© <span id="year"></span> HAGERTY ARMORY. ALL RIGHTS RESERVED.</span><span>ALL SERVICES SUBJECT TO APPLICABLE FEDERAL, STATE & LOCAL LAW.</span></div></footer>
+   <script src="script.js"></script>
+ </body>
+ </html>--- a/styles.css
++++ b/styles.css
+@@ -10,3 +10,5 @@
+ .site-footer{background:#090a09;padding:45px 5.5% 20px}.footer-main{display:flex;align-items:center;justify-content:space-between;padding-bottom:40px}.footer-main>p{font:italic 18px/1.4 var(--head);color:#aaa79d}.footer-top{font-size:9px;letter-spacing:1.5px;color:var(--gold)}.footer-bottom{border-top:1px solid var(--line);padding-top:18px;display:flex;justify-content:space-between;color:#74736d;font-size:8px;letter-spacing:1.3px}
+ @media(max-width:900px){.main-nav{gap:18px}.intro{grid-template-columns:1fr 2fr;gap:30px}.intro-note{grid-column:2}.craft-content{padding:70px 8%}.contact-section{gap:40px}.service-info{padding:22px 20px}}
+ @media(max-width:680px){.topline{font-size:7px;letter-spacing:1px;padding:0 4%}.site-header{height:72px;padding:0 5%}.brand-mark{width:38px;height:38px}.brand-copy strong{font-size:18px}.menu-toggle{display:block}.main-nav{display:none;position:absolute;top:72px;left:0;right:0;background:#131512;padding:22px 6%;flex-direction:column;align-items:stretch;gap:18px;border-bottom:1px solid var(--line)}.main-nav.open{display:flex}.nav-cta{text-align:center}.hero{height:680px;min-height:0;background-position:58% center}.hero-content{margin:0 7%;padding-bottom:35px}.hero h1{font-size:82px}.hero-lede{font-size:16px}.hero-stamp{width:85px;height:85px;right:7%;bottom:16%}.hero-stamp strong{font-size:26px}.hero-bottom{font-size:7px;letter-spacing:1px;padding:13px 5%}.hero-bottom span:nth-child(2){display:none}.intro{display:block;padding-top:75px;padding-bottom:75px}.intro>.section-kicker{margin-bottom:35px}.intro-note{margin-top:40px}.section-wrap{padding-left:6%;padding-right:6%}.services-section{padding:75px 0}.section-heading{display:block}.section-heading>p{margin-top:18px}.service-grid{grid-template-columns:1fr}.service-wide{grid-column:auto;grid-template-columns:1fr}.service-card{grid-template-columns:1fr}.service-image{min-height:210px}.service-info{padding:24px}.craft-section{grid-template-columns:1fr}.craft-photo{min-height:300px}.craft-content{padding:65px 7%}.process-section{padding-top:75px;padding-bottom:75px}.process-grid{grid-template-columns:1fr 1fr;gap:35px 20px;margin-top:40px}.quote-band{padding:65px 6%}.contact-section{grid-template-columns:1fr;gap:35px;padding-top:75px;padding-bottom:75px}.contact-form{padding:23px 18px}.form-row{grid-template-columns:1fr;gap:0}.faq-section{padding:70px 0}.footer-main{align-items:flex-start;gap:22px;flex-wrap:wrap}.footer-main>p{width:100%;order:3}.footer-bottom{gap:12px;flex-direction:column}.footer-bottom span:last-child{line-height:1.5}}
++
++.contact-lines a{font-size:13px;color:var(--cream);margin-top:5px}.contact-lines a:hover{color:var(--gold2)}
+--- a/script.js
++++ b/script.js
+@@ -20,8 +20,8 @@
+   const body = encodeURIComponent(
+     `Name: ${data.get("name")}\nEmail: ${data.get("email")}\nService: ${data.get("service")}\n\nProject details:\n${data.get("message")}\n\nPlease reply to discuss next steps.`
+   );
+-  // Replace this placeholder with the shop's public inquiry email before launch.
+-  window.location.href = `mailto:YOUR-EMAIL@example.com?subject=${subject}&body=${body}`;
++  // Opens the shop's public inquiry email with the form details prefilled.
++  window.location.href = `mailto:hagertyarmory@gmail.com?subject=${subject}&body=${body}`;
+   document.querySelector(".form-status").textContent =
+-    "Your email app should open with the inquiry prepared. Add the shop email address in script.js before publishing.";
++    "Your email app should open with the inquiry prepared.";
+ });
+--- a/README.md
++++ b/README.md
+@@ -9,10 +9,9 @@
+ - `_headers` — basic security headers for Cloudflare Pages
+ 
+ ## Before publishing
+-1. In `script.js`, replace `YOUR-EMAIL@example.com` with the business's public inquiry email.
+-2. Update the Ohio/service-area wording, contact details, and service descriptions to match the actual business.
+-3. Add real shop photography and confirm you have rights to use it. Current photography is loaded from Unsplash URLs.
+-4. Have the final service descriptions, intake process, privacy notice, and legal/compliance language reviewed for the actual business and jurisdiction.
++1. Confirm the published address, phone number, email, FFL details, and service descriptions are accurate and current.
++2. Add real shop photography and confirm you have rights to use it. Current photography is loaded from Unsplash URLs.
++3. Have the final service descriptions, intake process, privacy notice, and legal/compliance language reviewed for the actual business and jurisdiction.
+ 
+ ## Deploy to Cloudflare Pages from GitHub
+ This is a static site; it requires no build step.
+@@ -31,3 +30,10 @@
+ 
+ ## Contact form
+ The form currently prepares an email using `mailto:`. It does not store or transmit form submissions to a server. Replace the placeholder email before launch. For a hosted form endpoint, connect a service such as Formspree or implement a Cloudflare Pages Function.
++
++## Business details currently displayed
++- 201 W North St, McArthur, OH 45651
++- (740) 253-4174
++- hagertyarmory@gmail.com
++- Home-based FFL dealer; local pickup by appointment
++- Type 07 FFL details and listed customization / gunsmithing services
